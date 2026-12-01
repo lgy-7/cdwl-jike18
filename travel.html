@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蜀韵·成都 - 攻略</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">蜀</div>
+            <span>蜀韵·成都</span>
+        </div>
+        <div class="hamburger">☰</div>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="food.html">美食</a></li>
+                <li><a href="sights.html">景点</a></li>
+                <li><a href="culture.html">文化</a></li>
+                <li><a href="travel.html" class="active">攻略</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">出行指南 · 畅游成都</h2>
+
+        <!-- 交通方式对比表格 -->
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>交通方式</th>
+                        <th>耗时</th>
+                        <th>费用</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>地铁</td>
+                        <td>覆盖全城</td>
+                        <td>¥3-12</td>
+                    </tr>
+                    <tr>
+                        <td>出租车</td>
+                        <td>视距离</td>
+                        <td>¥15-60</td>
+                    </tr>
+                    <tr>
+                        <td>景区直通车</td>
+                        <td>1-1.5h</td>
+                        <td>¥25-35</td>
+                    </tr>
+                    <tr>
+                        <td>共享单车</td>
+                        <td>3km内</td>
+                        <td>¥1.5/30min</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 旅游咨询表单 -->
+        <div class="contact-form">
+            <h3>旅游咨询</h3>
+            <form action="#" method="POST">
+                <!-- 姓名 -->
+                <div class="form-item">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <!-- 手机 -->
+                <div class="form-item">
+                    <label for="phone">手机</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <!-- 出发日期 -->
+                <div class="form-item">
+                    <label for="date">出发日期</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <!-- 同行人数 -->
+                <div class="form-item">
+                    <label for="people">同行人数</label>
+                    <input type="number" id="people" name="people" min="1" value="1" required>
+                </div>
+                <!-- 备注需求 -->
+                <div class="form-item">
+                    <label for="remark">备注需求</label>
+                    <textarea id="remark" name="remark" rows="3" placeholder="请填写您的特殊需求或疑问"></textarea>
+                </div>
+                <!-- 提交按钮 -->
+                <button type="submit" class="submit-btn">提交咨询</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>关于我们</h4>
+                    <p>蜀韵成都文旅宣传平台</p>
+                    <p>展现天府之国的独特魅力</p>
+                </div>
+                <div class="footer-col">
+                    <h4>联系方式</h4>
+                    <p>咨询热线：028-88888888</p>
+                    <p>邮箱：tour@chengdu.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>官方账号</h4>
+                    <p>微信公众号：蜀韵成都</p>
+                    <p>微博：@成都文旅</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 蜀韵·成都 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-top">↑</div>
+    <script src="js/main.js"></script>
+</body>
+</html>

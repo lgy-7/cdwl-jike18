@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蜀韵·成都 - 首页</title>
+    <!-- 引入外部样式 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 页头导航区 -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">蜀</div>
+            <span>蜀韵·成都</span>
+        </div>
+        <!-- 汉堡菜单按钮（移动端） -->
+        <div class="hamburger">☰</div>
+        <!-- 导航菜单 -->
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="food.html">美食</a></li>
+                <li><a href="sights.html">景点</a></li>
+                <li><a href="culture.html">文化</a></li>
+                <li><a href="travel.html">攻略</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner轮播区域 -->
+    <div class="banner">
+        <div class="banner-slides">
+            <!-- 第一张轮播图 -->
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/seed/chengdu1/1920/1080');">
+                <div class="banner-text">
+                    <h2>天府之国 安逸成都</h2>
+                    <p>一座来了就不想离开的城市</p>
+                </div>
+            </div>
+            <!-- 第二张轮播图 -->
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/seed/panda/1920/1080');">
+                <div class="banner-text">
+                    <h2>萌趣熊猫 天府名片</h2>
+                    <p>与国宝来一场温柔邂逅</p>
+                </div>
+            </div>
+            <!-- 第三张轮播图 -->
+            <div class="banner-slide" style="background-image: url('https://picsum.photos/seed/jinli/1920/1080');">
+                <div class="banner-text">
+                    <h2>古街烟火 蜀韵悠长</h2>
+                    <p>品三国文化，逛川西古巷</p>
+                </div>
+            </div>
+        </div>
+        <!-- 轮播指示器 -->
+        <div class="banner-dots">
+            <div class="banner-dot active"></div>
+            <div class="banner-dot"></div>
+            <div class="banner-dot"></div>
+        </div>
+    </div>
+
+    <!-- 视频播放区域 -->
+    <section class="container">
+        <h2 class="section-title">印象成都</h2>
+        <div class="media-wrapper">
+            <!-- 视频：本地素材需放入对应目录 -->
+            <video src="media/cd1.mp4" poster="images/Welcome to Chengdu.jpg" controls>
+                您的浏览器不支持视频播放
+            </video>
+        </div>
+
+        <!-- 成都介绍文字 -->
+        <div class="intro-text">
+            <p>成都，别称蓉城、锦城，是古蜀文明的重要发祥地，素有“天府之国”的美誉。这座拥有两千多年建城史的城市，既沉淀着三国文化的厚重底蕴，又洋溢着时尚鲜活的现代气息。在这里，你可以走进武侯祠追思三国风云，漫步宽窄巷子感受川西民居风情，在熊猫基地与国宝大熊猫亲密接触，更能在街头巷尾品尝麻辣鲜香的火锅与地道小吃。</p>
+            <p style="margin-top: 16px;">茶馆里的盖碗茶、巷子里的川剧变脸、市井中的烟火气，共同勾勒出成都“慢生活、快发展”的独特气质。安逸闲适的生活节奏与蓬勃向上的城市活力在这里完美交融，让每一位到访者都能读懂属于成都的幸福密码。</p>
+        </div>
+    </section>
+
+    <!-- 图片展示区域 -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">成都印象</h2>
+            <div class="gallery-grid">
+                <!-- 熊猫图片 -->
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/panda-show/400/300" alt="天府熊猫">
+                    <p>天府熊猫 · 萌动全城</p>
+                </div>
+                <!-- 火锅图片 -->
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/hotpot/400/300" alt="成都火锅">
+                    <p>麻辣火锅 · 川味灵魂</p>
+                </div>
+                <!-- 锦里图片 -->
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/seed/jinli-show/400/300" alt="锦里古街">
+                    <p>锦里古街 · 三国烟火</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚区域 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>关于我们</h4>
+                    <p>蜀韵成都文旅宣传平台</p>
+                    <p>展现天府之国的独特魅力</p>
+                </div>
+                <div class="footer-col">
+                    <h4>联系方式</h4>
+                    <p>咨询热线：028-88888888</p>
+                    <p>邮箱：tour@chengdu.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>官方账号</h4>
+                    <p>微信公众号：蜀韵成都</p>
+                    <p>微博：@成都文旅</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 蜀韵·成都 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <div class="back-top">↑</div>
+
+    <!-- 引入脚本 -->
+    <script src="js/main.js"></script>
+</body>
+</html>
